@@ -1,0 +1,102 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+pubspec.lock
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio/Gradle
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle/
+/android/gradle/
+/android/local.properties
+*.apk
+*.aab
+
+# iOS/Xcode
+/ios/Pods/
+/ios/Podfile.lock
+ios/**/*.pbxuser
+ios/**/*.perspective
+ios/**/*.perspectivev3
+ios/**/*.xcworkspace/xcuserdata/
+ios/**/*.xcworkspace/xcshareddata/
+*.xcarchive
+*.xcworkspace
+**/*.moved-aside
+**/*.xcodeproj/xcuserdata/
+
+# Web
+/web/.dart_tool/
+/web/packages
+/web/.packages
+
+# Symbols
+app.*.symbols
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor backups
+*.bak
+*.tmp
+
+# Node dependencies (if any)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# macOS
+.AppleDouble
+.LSOverride
+*.swp
+.vscode/
+
+# Generated files
+lib/generated/
+lib/generated_plugin_registrant.dart
